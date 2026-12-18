@@ -43,3 +43,4 @@ for (const file of files) {
 archive.end();
 await completion;
 console.info(`Created ${path.relative(root, archivePath)}`);
+
